@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  --obmc-navy: #003865;
+  --obmc-teal: #2a91ad;
+  --obmc-soft-bg: #f4f8fb;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333333;
+  background-color: #ffffff;
+  overflow-x: hidden;
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Signature OBMC Colors */
+.obmc-navy {
+  color: var(--obmc-navy) !important;
+}
+
+.obmc-teal {
+  color: var(--obmc-teal) !important;
+}
+
+/* Navbar Styling */
+#top-nav {
+  background-color: #ffffff;
+  border-bottom: 3px solid var(--obmc-navy);
+}
+
+.brand-pic {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+}
+
+.nav-link {
+  color: #444444;
+  font-size: 0.92rem;
+  font-weight: 500;
+  margin: 0 6px;
+}
+
+.nav-link:hover {
+  color: var(--obmc-navy) !important;
+  font-weight: 700;
+}
+
+/* Images */
+.hero-pic {
+  max-height: 440px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.card-pic {
+  width: 100%;
+  height: 215px;
+  object-fit: cover;
+  border-radius: 16px;
+  transition: transform 0.25s ease;
+}
+
+.card-pic:hover {
+  transform: translateY(-4px);
+}
+
+/* Page 3 Enrollment Form Styling */
+body.enroll-bg {
+  background: linear-gradient(rgba(0, 56, 101, 0.55), rgba(0, 56, 101, 0.55)),
+              url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5vnYGIhZNmAtHnzIhAnp8kwYKcOSz732se2s8vwfmTA&s') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.header-title {
+  color: #ffffff;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+.form-card {
+  background-color: rgba(255, 255, 255, 0.94);
+  border-radius: 14px;
+  padding: 30px;
+  max-width: 850px;
+  margin: 0 auto 40px auto;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+}
+
+/* Footer */
+#bottom-footer {
+  background-color: var(--obmc-soft-bg);
+  border-top: 2px solid #dce7f0;
+  margin-top: auto;
+}
+
+#bottom-footer a {
+  text-decoration: none;
+}
+
+#bottom-footer a:hover {
+  text-decoration: underline;
+  color: var(--obmc-teal) !important;
+}
+/* Page 4 Contact Us Styling */
+body.contact-bg {
+  background: linear-gradient(rgba(0, 56, 101, 0.55), rgba(0, 56, 101, 0.55)),
+              url('https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/9804865a-f6de-47d0-b463-c569491b9621/OBMC+MONTESSORI+FV+1+-+AY+2026+FA.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
